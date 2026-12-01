@@ -42,7 +42,7 @@ export const projects = [
     status: "Live",
     image: "./assets/aniwatchlist.jpg",
     imageAlt:
-      "AniWatchList homepage with an anime search bar and a featured show banner",
+      "AniWatchList homepage with an anime hero banner, search bar, and the AWL Weekly news card",
     description:
       "Built a web app for tracking anime series and movies to replace a notes-app watchlist. Users sign up, search the site's own catalog of 2,800+ titles, track episode and runtime progress, and organize shows into Currently Watching and Completed, with trending, airing, and Continue Watching sections on the home page.",
     technologies: [
