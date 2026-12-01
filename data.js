@@ -59,6 +59,29 @@ export const projects = [
     live: "https://aniwatchlist.com",
   },
   {
+    id: "tekkers",
+    name: "Tekkers",
+    tagline: "Daily pixel-art football trivia game with accounts and friends leaderboards.",
+    status: "Live",
+    image: "./assets/tekkers.jpg",
+    imageAlt:
+      "Tekkers title screen with a pixel-art scoreboard logo above a favela street scene",
+    description:
+      "Built a side-scrolling football trivia game where players answer seven daily questions in 25 seconds each, and rarer answers kick the ball further through hand-drawn pixel-art stadiums. Answers are matched while ignoring case, accents, and typos. A dependency-free Node backend with SQLite handles optional Google sign-in, score history, friends leaderboards, and how today's players compared.",
+    technologies: [
+      "JavaScript",
+      "HTML Canvas",
+      "CSS",
+      "Node.js",
+      "SQLite",
+      "Google OAuth",
+      "Cloudflare Tunnel",
+    ],
+    // Repository is private
+    github: null,
+    live: "https://tekkers.gg",
+  },
+  {
     id: "guitar-inventory",
     name: "Guitar Inventory",
     tagline: "Full-stack inventory app with Java APIs and PostgreSQL.",
